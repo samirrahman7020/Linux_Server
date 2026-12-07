@@ -30,7 +30,7 @@ Throughout this project, I have been developing my understanding of Linux, serve
 
 ## ⚠️ Challenges and Solutions
 > [!WARNING]
-> You can find the solutions to any issues I encountered in the [Issues](/Documents/Issues) folder
+> You can find the solutions to any issues I encountered in the [Issues](/Issues/) folder
 
 
 ## 🎯 Next Steps and Improvements
