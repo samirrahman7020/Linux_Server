@@ -25,7 +25,9 @@
 > sudo netplan try
 > ```
 > If there are no errors run:
-
+> ```bash
+> sudo netplan apply
+> ```
 
 
 ## 📚 What I Learned
@@ -34,6 +36,3 @@
 >  - How Ubuntu Server manages network configuration using NetPlan
 >  - How to configure a wireless interface
 > - How to troubleshoot network connectivity using Linux Commands
-> ```bash
-> sudo netplay apply
-> ```
