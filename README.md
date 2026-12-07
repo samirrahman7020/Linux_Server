@@ -29,6 +29,8 @@ Throughout this project, I have been developing my understanding of Linux, serve
 > | 🔄 Automatic Updates and Kernel Maintenance | Enabled unattended security updates to keep the server protected and created custom aliases to streamline Linux processes |
 
 ## ⚠️ Challenges and Solutions
+> [!WARNING]
+> You can find the solutions to any issues I encountered in the [Issues](/Documents/Issues) folder
 
 
 ## 🎯 Next Steps and Improvements
