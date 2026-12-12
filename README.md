@@ -14,7 +14,11 @@ Throughout this project, I have been developing my understanding of Linux, serve
 > To view more details about this project, visit the following documents:
 > <ul>
   [Setup and Security](/Documents/Setup_and_Security.md)
-</ul>
+> </ul>
+> <ul>
+  [Samba](/Documents/Samba_Setup.md)
+> </ul>
+
 
 
 ## 🛠️ Features 
