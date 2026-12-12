@@ -86,7 +86,7 @@ sudo systemctl reload smbd
 sudo ufw allow samba
 ```
 - [x] Run ufw status to verify
-![Samba_ufw] (../Linux_Server/Images/Samba/sudo_ufw_status.png)
+![Samba_ufw](../Images/Samba/sudo_ufw_status.png)
 
 * ```valid users ``` and ```guest ok``` have been set to the group created and ```no```. This was done to ensure that users must authenticate themselves to access the share.
 > [!TIP]
