@@ -9,6 +9,8 @@
 
  - [x] Install the Samba Package
  - [x] Check the Samba Daemon status
+       
+![samba_Status](../Images/Samba/smbd_status.png)
 
 > [!NOTE]
 > * Install the Samba package using the following commands:
@@ -72,6 +74,8 @@ sudo nvim /etc/samba/smb.conf
     valid users = @smbgroup
     guest ok = no
 ```
+![Samba_Config](../Images/Samba/samba2.png)
+
 - [x] Reload the samba service:
 ```bash
 sudo systemctl reload smbd
@@ -81,8 +85,10 @@ sudo systemctl reload smbd
 > [!TIP]
 > You could also add ```hosts allow``` and ```hosts deny``` to only allow access from certain IP's. However, my requirements included access from any IP, so this was not added.
 
-# 1.4 Access from Windows
+# 1.5 Access from Windows
 To access the share from windows, follow the next steps
 
 - [x] Access the Samba share by entering the server IP into File Explorer
 - [x] Map the Network drive onto your device after you have confirmed you can access it
+
+ ![Samba Share](../Images/Samba/samba_share.png)
