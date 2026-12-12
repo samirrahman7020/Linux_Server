@@ -55,7 +55,7 @@ sudo chown srahman02:smbgroup /FilePath
 sudo chmod 755 /FilePath
 ```
 
-# 1.4 Edit the configuration file
+# 1.4 Edit the configuration file and enable firewall
 
 > [!WARNING]
 > When editing the configuration file, only change what is required. In addition, ensure the proper security measures required for your share are added correctly.
@@ -80,6 +80,13 @@ sudo nvim /etc/samba/smb.conf
 ```bash
 sudo systemctl reload smbd
 ```
+
+- [x] Enable Samba in ufw
+```bash
+sudo ufw allow samba
+```
+- [x] Run ufw status to verify
+![Samba_ufw] (../Linux_Server/Images/Samba/sudo_ufw_status.png)
 
 * ```valid users ``` and ```guest ok``` have been set to the group created and ```no```. This was done to ensure that users must authenticate themselves to access the share.
 > [!TIP]
