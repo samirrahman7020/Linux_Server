@@ -27,6 +27,7 @@ Throughout this project, I have been developing my understanding of Linux, serve
 > | 🛡️ UFW Firewall | Configured firewall rules to allow SSH connections and block external ports |
 > | 🚨 Fail2Ban | Installed Fail2Ban to help protect against repeated failed login attempts and to block suspicious IP's |
 > | 🔄 Automatic Updates and Kernel Maintenance | Enabled unattended security updates to keep the server protected and created custom aliases to streamline Linux processes |
+> | 📁 Samba | Installed and configured Samba to enable shared folder access across a network |
 
 ## ⚠️ Challenges and Solutions
 > [!WARNING]
