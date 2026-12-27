@@ -5,8 +5,6 @@
 > * This document tracks the Samba file server that has been implemented. In this section of the project, I learned how to install Samba, allow access to a share through a network, access it through Windows and configuring user permissions for directories.
 
 # 1.1 Initial Setup
-**Status:** <span style="color:green"> Complete</span>
-
  - [x] Install the Samba Package
  - [x] Check the Samba Daemon status
        
@@ -23,7 +21,6 @@
 > ```
 
 # 1.2 Creating the Directory
-**Status:** <span style="color:green"> Complete</span>
 Firstly, a share must be configured in the server.
 
 - [x] Create a directory using mkdir
