@@ -48,4 +48,10 @@ pihole -a -p
 # 1.4 Local DNS and DNS Records
 
 - [x] Explore DNS queries by devices on my network
+* To access DNS queries, navigate to the Query Log section within the Pi-hole admin interface, where you can view DNS requests, their originating clients and their status. The interface also colour codes what domains are allowed and blocked.
 - [x] Create a Local DNS entry and test its functionality
+> * Navigate to the Local DNS section and then into `DNS Records`
+> * Create a new entry for your record, with its Domain and associated IP
+> * Use `ping` to test connectivity
+
+
