@@ -12,14 +12,15 @@ Throughout this project, I have been developing my understanding of Linux, serve
 >[!IMPORTANT]
 > This project is currently in progress and will be updated with further additions and technologies.
 > To view more details about this project, visit the following documents:
-> <ul>
-  [Setup and Security](/Documents/Setup_and_Security.md)
-> </ul>
-> <ul>
-  [Samba](/Documents/Samba_Setup.md)
-> </ul>
-
-
+>
+> <div align="center"> 
+> 
+> | Documentation |
+> |---|
+> | 🔒 [Setup and Security](Documents/Setup_and_Security.md) | 
+> | 📁 [Samba](Documents/Samba_Setup.md) | 
+> | 🌐 [Pi-hole](Documents/Pihole.md) | 
+> </div>
 
 ## 🛠️ Features 
 > [!NOTE]
