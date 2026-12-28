@@ -32,6 +32,7 @@ Throughout this project, I have been developing my understanding of Linux, serve
 > | 🚨 Fail2Ban | Installed Fail2Ban to help protect against repeated failed login attempts and to block suspicious IP's |
 > | 🔄 Automatic Updates and Kernel Maintenance | Enabled unattended security updates to keep the server protected and created custom aliases to streamline Linux processes |
 > | 📁 Samba | Installed and configured Samba to enable shared folder access across a network |
+> | <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/pi-hole/default.svg" width="20" height="20" align="absmiddle" alt="Pi-hole" /> Pi-hole | Installed and configured Pi-hole for local DNS, ad blocking and DNS query monitoring |
 
 ## ⚠️ Challenges and Solutions
 > [!WARNING]
