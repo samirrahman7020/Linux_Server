@@ -36,6 +36,8 @@ sudo ufw allow from SERVER_IP/24 to any port 80 proto tcp
 ```bash
 pihole -a -p
 ```
+![pihole_dashboard](../Images/Pi-hole/pihole_dashboard.png)
+
 # 1.3 Using Pi-hole DNS
  - [x] Configure adapter settings to use Pi-Hole DNS
 
@@ -45,13 +47,32 @@ pihole -a -p
 > * Because Pi-Hole is configured on IPv4, find `IPv4` in the adapter options and select `properties`
 > * Configure so that DNS is obtained from `SERVER_IP` instead of it being obtained automatically
 
+![dns_settings](../Images/Pi-hole/dns_adapter_settings.png)
+
+* You can then test the functionality of the DNS server using the command `nslookup url`
+
+![nslookup](../Images/Pi-hole/nslookup.png)
+
 # 1.4 Local DNS and DNS Records
 
 - [x] Explore DNS queries by devices on my network
+
 * To access DNS queries, navigate to the Query Log section within the Pi-hole admin interface, where you can view DNS requests, their originating clients and their status. The interface also colour codes what domains are allowed and blocked.
+
+![DNS_records](../Images/Pi-hole/dns_records.png)
+
 - [x] Create a Local DNS entry and test its functionality
+
 > * Navigate to the Local DNS section and then into `DNS Records`
 > * Create a new entry for your record, with its Domain and associated IP
+
+![Pihole_localdns](../Images/Pi-hole/local_dns_pihole.png)
+
 > * Use `ping` to test connectivity
 
+![local_dns_ping](../Images/Pi-hole/localdns_ping.png)
 
+> [!TIP]
+> This also allows you to use other applications and services with the IP, for example `Samba`
+
+![Samba](../Images/Pi-hole/domain_name_for_samba.png)
