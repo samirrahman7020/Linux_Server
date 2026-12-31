@@ -20,6 +20,7 @@ Throughout this project, I have been developing my understanding of Linux, serve
 > | 🔒 [Setup and Security](Documents/Setup_and_Security.md) | 
 > | 📁 [Samba](Documents/Samba_Setup.md) | 
 > | 🌐 [Pi-hole](Documents/Pihole.md) | 
+> | 📡 [Avahi](Documents/Avahi.md) |
 > </div>
 
 ## 🛠️ Features 
@@ -34,6 +35,7 @@ Throughout this project, I have been developing my understanding of Linux, serve
 > | 🔄 Automatic Updates and Kernel Maintenance | Enabled unattended security updates to keep the server protected and created custom aliases to streamline Linux processes |
 > | 📁 Samba | Installed and configured Samba to enable shared folder access across a network |
 > | <img src="https://cdn.jsdelivr.net/gh/glincker/thesvg@main/public/icons/pi-hole/default.svg" width="20" height="20" align="absmiddle" alt="Pi-hole" /> Pi-hole | Installed and configured Pi-hole for local DNS, ad blocking and DNS query monitoring |
+> | 🐵 Avahi | Installed and configured Avahi for mDNS resolution and network device discovery | 
 
 ## ⚠️ Challenges and Solutions
 > [!WARNING]
