@@ -1,6 +1,6 @@
 ### <h1 style="color: #3498db;">Linux Server -- Avahi Setup</h1>
 
-## 1. 27/12/2026
+## 1. 31/12/2026
 
 > [!IMPORTANT]
 > This document tracks the configuration of Avahi, including enabling hostname resolution through mDNS and configuring network interfaces.
